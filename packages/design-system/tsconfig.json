@@ -1,5 +1,5 @@
 {
-  "extends": "@toss-place/tsconfig/react.json",
+  "extends": "@mini-pos/tsconfig/react.json",
   "compilerOptions": {
     // 디자인 시스템은 Emotion에 의존하지 않음
     "jsxImportSource": "react",

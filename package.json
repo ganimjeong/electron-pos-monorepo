@@ -1,5 +1,5 @@
 {
-  "name": "toss-place",
+  "name": "electron-pos-monorepo",
   "private": true,
   "packageManager": "yarn@4.18.1",
   "engines": {
@@ -12,12 +12,12 @@
   ],
   "scripts": {
     "postinstall": "husky",
-    "dev:order": "yarn workspace @toss-place/order dev",
-    "dev:cash": "yarn workspace @toss-place/cash dev",
-    "dev:shell": "yarn workspace @toss-place/shell dev",
-    "build": "yarn workspaces foreach -Ap --topological-dev --exclude toss-place run build",
-    "typecheck": "yarn workspaces foreach -Ap --exclude toss-place run typecheck",
-    "test": "yarn workspaces foreach -Ap --exclude toss-place run test",
+    "dev:order": "yarn workspace @mini-pos/order dev",
+    "dev:cash": "yarn workspace @mini-pos/cash dev",
+    "dev:shell": "yarn workspace @mini-pos/shell dev",
+    "build": "yarn workspaces foreach -Ap --topological-dev --exclude electron-pos-monorepo run build",
+    "typecheck": "yarn workspaces foreach -Ap --exclude electron-pos-monorepo run typecheck",
+    "test": "yarn workspaces foreach -Ap --exclude electron-pos-monorepo run test",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
@@ -25,7 +25,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
-    "@toss-place/eslint-config": "workspace:^",
+    "@mini-pos/eslint-config": "workspace:^",
     "eslint": "^9.39.5",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",

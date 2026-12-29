@@ -1,4 +1,4 @@
-import { sumWon } from '@toss-place/utils';
+import { sumWon } from '@mini-pos/utils';
 import { useState } from 'react';
 
 import type { CartItem, Menu } from '../models';

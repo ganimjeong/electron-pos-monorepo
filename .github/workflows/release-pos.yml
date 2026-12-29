@@ -67,7 +67,7 @@ jobs:
           # 번들 결과물은 OS와 상관없이 같으므로 소스맵은 macOS 잡에서만 올림
           SENTRY_AUTH_TOKEN: ${{ matrix.os == 'macos-latest' && secrets.SENTRY_AUTH_TOKEN || '' }}
 
-      - run: yarn workspace @toss-place/shell package ${{ matrix.platform }}
+      - run: yarn workspace @mini-pos/shell package ${{ matrix.platform }}
 
       # 빌드 성공이 실행 성공은 아니므로, 패키징한 앱을 띄워 번들이 실제로 그려지는지 확인함
       - name: Smoke test

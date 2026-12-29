@@ -1,5 +1,5 @@
 import { createPaymentClient, createStorageJournal } from '@ajinjeong/payment-sdk';
-import { getPosBridge, type CardPaymentFailureReason } from '@toss-place/pos-bridge';
+import { getPosBridge, type CardPaymentFailureReason } from '@mini-pos/pos-bridge';
 
 import { createPaymentMonitoringPlugin } from './paymentMonitoringPlugin';
 
@@ -17,6 +17,6 @@ export const paymentClient = createPaymentClient({
     lookup: idempotencyKey => getPosBridge().getCardPayment(idempotencyKey),
   },
   isAmbiguous: reason => AMBIGUOUS_REASONS.has(reason),
-  journal: createStorageJournal(window.localStorage, 'toss-place:order:payment-journal'),
+  journal: createStorageJournal(window.localStorage, 'mini-pos:order:payment-journal'),
   plugins: [createPaymentMonitoringPlugin()],
 });

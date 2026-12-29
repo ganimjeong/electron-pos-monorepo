@@ -1,7 +1,7 @@
 import { join } from 'node:path';
 
-import { POS_BRIDGE_CHANNELS } from '@toss-place/pos-bridge/channels';
-import type { CardPaymentRequest, PosBridge, Receipt } from '@toss-place/pos-bridge';
+import { POS_BRIDGE_CHANNELS } from '@mini-pos/pos-bridge/channels';
+import type { CardPaymentRequest, PosBridge, Receipt } from '@mini-pos/pos-bridge';
 import { app, BrowserWindow, ipcMain, Menu } from 'electron';
 
 import { resolveBundleUrl, type BundleName } from './bundles';

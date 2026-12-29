@@ -1,3 +1,3 @@
-import { createBundleConfig } from '@toss-place/vite-config';
+import { createBundleConfig } from '@mini-pos/vite-config';
 
 export default createBundleConfig({ port: 5174 });

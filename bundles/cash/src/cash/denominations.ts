@@ -1,4 +1,4 @@
-import { sumWon } from '@toss-place/utils';
+import { sumWon } from '@mini-pos/utils';
 
 /** 금전함에 들어가는 권종. 큰 금액부터 셈 */
 export const DENOMINATIONS = [50000, 10000, 5000, 1000, 500, 100, 50, 10] as const;

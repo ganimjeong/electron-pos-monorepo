@@ -1,3 +1,3 @@
-import { createConfig } from '@toss-place/eslint-config';
+import { createConfig } from '@mini-pos/eslint-config';
 
 export default createConfig();

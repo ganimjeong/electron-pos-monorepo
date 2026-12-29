@@ -1,4 +1,4 @@
-import type { Receipt } from '@toss-place/pos-bridge';
+import type { Receipt } from '@mini-pos/pos-bridge';
 
 import type { CartItem } from '../models';
 

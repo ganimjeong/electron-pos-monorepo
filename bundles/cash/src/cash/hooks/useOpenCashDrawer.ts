@@ -1,4 +1,4 @@
-import { getPosBridge } from '@toss-place/pos-bridge';
+import { getPosBridge } from '@mini-pos/pos-bridge';
 import { useState } from 'react';
 
 const FAILURE_MESSAGES = {

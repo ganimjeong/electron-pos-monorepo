@@ -6,11 +6,11 @@
   "author": "ganimjeong",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ganimjeong/Toss-Place.git",
+    "url": "git+https://github.com/ganimjeong/electron-pos-monorepo.git",
     "directory": "packages/payment-sdk"
   },
-  "homepage": "https://github.com/ganimjeong/Toss-Place/tree/main/packages/payment-sdk#readme",
-  "bugs": "https://github.com/ganimjeong/Toss-Place/issues",
+  "homepage": "https://github.com/ganimjeong/electron-pos-monorepo/tree/main/packages/payment-sdk#readme",
+  "bugs": "https://github.com/ganimjeong/electron-pos-monorepo/issues",
   "type": "module",
   "sideEffects": false,
   "engines": {
@@ -55,7 +55,7 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.2",
-    "@toss-place/tsconfig": "workspace:^",
+    "@mini-pos/tsconfig": "workspace:^",
     "publint": "^0.3.15",
     "tsdown": "^0.23.2",
     "typescript": "~6.0.3",

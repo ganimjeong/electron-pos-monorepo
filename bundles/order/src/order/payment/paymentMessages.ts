@@ -1,6 +1,6 @@
 import type { PaymentFailureReason, PaymentOutcome } from '@ajinjeong/payment-sdk';
-import type { CardPaymentFailureReason } from '@toss-place/pos-bridge';
-import { formatWon } from '@toss-place/utils';
+import type { CardPaymentFailureReason } from '@mini-pos/pos-bridge';
+import { formatWon } from '@mini-pos/utils';
 
 type CardPaymentOutcome = PaymentOutcome<CardPaymentFailureReason>;
 

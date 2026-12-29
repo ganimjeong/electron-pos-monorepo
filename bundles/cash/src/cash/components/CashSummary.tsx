@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
-import { vars } from '@toss-place/design-system';
-import { formatWon } from '@toss-place/utils';
+import { vars } from '@mini-pos/design-system';
+import { formatWon } from '@mini-pos/utils';
 
 import { getExpectedCash } from '../apis/cashSession';
 import { useCashSessionQuery } from '../hooks/useCashSessionQuery';

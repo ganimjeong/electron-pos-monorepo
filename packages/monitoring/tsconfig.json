@@ -1,5 +1,5 @@
 {
-  "extends": "@toss-place/tsconfig/react.json",
+  "extends": "@mini-pos/tsconfig/react.json",
   "compilerOptions": {
     "jsxImportSource": "react"
   },

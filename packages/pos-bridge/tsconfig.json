@@ -1,5 +1,5 @@
 {
-  "extends": "@toss-place/tsconfig/base.json",
+  "extends": "@mini-pos/tsconfig/base.json",
   "compilerOptions": {
     "lib": ["ES2023", "DOM"]
   },

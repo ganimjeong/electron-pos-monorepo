@@ -64,24 +64,24 @@ refactor(utils): 금액 나누기 로직을 splitWon으로 분리
 ## 그라운드 룰
 
 1. `any`, 타입 단언(`as`), non-null 단언(`!`)은 쓰지 않음. 꼭 필요하면 `eslint-disable` 주석에 이유를 남김.
-2. 색상, 글자 크기, 간격 값을 직접 쓰지 않고 `@toss-place/design-system`의 `vars`를 씀.
+2. 색상, 글자 크기, 간격 값을 직접 쓰지 않고 `@mini-pos/design-system`의 `vars`를 씀.
 3. 비동기 데이터는 `useSuspenseQuery`로 가져오고, 화면 영역 단위로 `ErrorBoundary`와 `Suspense`를 둠. 컴포넌트 안에서 `isLoading` 분기를 하지 않음.
 4. 로딩 화면은 실제 레이아웃과 같은 크기의 스켈레톤으로 만들어 화면이 밀리지 않게 함.
 5. 모달, 다이얼로그는 `overlay-kit`의 `overlay.open`으로 띄움. 열림 상태를 여기저기 들고 다니지 않음.
-6. 금액은 원 단위 정수로만 다루고, 계산은 `@toss-place/utils`의 금액 함수를 씀. 금액 표시에는 `tabular-nums`를 적용함.
+6. 금액은 원 단위 정수로만 다루고, 계산은 `@mini-pos/utils`의 금액 함수를 씀. 금액 표시에는 `tabular-nums`를 적용함.
 7. 카드 결제는 `@ajinjeong/payment-sdk`의 `pay`로만 요청함. 멱등 키, 결과를 모르는 결제의 조회, 저널은 SDK가 맡음. 번들에서 `requestCardPayment`를 직접 부르면 린트가 막음.
 8. 기기 기능은 `getPosBridge()`로만 호출하고 실패 사유별 안내 문구를 둠. 번들에서 Electron API를 직접 쓰지 않음.
 9. 버튼처럼 누르는 요소는 `vars.size.touchTarget` 이상 크기로 만듦.
 10. 접근성 린트(jsx-a11y) 경고를 무시하지 않음. 아이콘 버튼에는 `aria-label`을 붙임.
 11. 코드 주석은 음슴체로 씀. 무엇을 하는지보다 왜 그렇게 했는지를 적음.
-12. 에러 리포팅은 `@toss-place/monitoring`으로만 함. 번들에서 `@sentry/*`를 직접 import하면 린트가 막음. 이벤트에는 주문 ID, 금액처럼 문제를 맞춰보는 데 필요한 값만 담고 손님 정보는 담지 않음.
+12. 에러 리포팅은 `@mini-pos/monitoring`으로만 함. 번들에서 `@sentry/*`를 직접 import하면 린트가 막음. 이벤트에는 주문 ID, 금액처럼 문제를 맞춰보는 데 필요한 값만 담고 손님 정보는 담지 않음.
 
 ## 새 번들 추가하기
 
 1. `bundles/cash`를 참고해 `bundles/<name>`을 만듦
-2. `package.json`의 `name`을 `@toss-place/<name>`으로 정함
+2. `package.json`의 `name`을 `@mini-pos/<name>`으로 정함
 3. `vite.config.ts`에서 `createBundleConfig({ port })`로 겹치지 않는 포트를 정함
-4. `apps/shell/src/bundles.ts`의 `BUNDLES`에 같은 포트로 등록하고, 셸 `package.json`의 `devDependencies`에 `@toss-place/<name>`을 추가함. 빠뜨리면 빌드 순서가 보장되지 않고 셸 테스트가 실패함
+4. `apps/shell/src/bundles.ts`의 `BUNDLES`에 같은 포트로 등록하고, 셸 `package.json`의 `devDependencies`에 `@mini-pos/<name>`을 추가함. 빠뜨리면 빌드 순서가 보장되지 않고 셸 테스트가 실패함
 5. `packages/eslint-config/index.mjs`의 번들 간 참조 금지 목록에 이름을 추가함
 
 ## 배포
@@ -110,7 +110,7 @@ npm
    - 인증을 기다려야 해서 입력을 받을 수 없는 환경(에디터 안 실행 창 등)에서는 인증 주소만 출력하고 끝남
 3. npmjs.com의 패키지 Settings → Trusted Publisher → GitHub Actions에 아래 값을 넣음. 저장한 뒤에는 고칠 수 없고 지우고 다시 만들어야 함
    - Organization or user: `ganimjeong` (GitHub 아이디. npm 아이디 `ajinjeong`과 다름)
-   - Repository: `Toss-Place`
+   - Repository: `electron-pos-monorepo`
    - Workflow filename: `release-payment-sdk.yml`
    - Allowed actions: `Allow npm publish`를 켬. 끄면 CI는 `npm stage publish`만 할 수 있고 사람이 웹에서 승인해야 공개됨. 이 워크플로는 `npm publish`로 바로 올림
 4. 같은 화면에서 Publishing access를 "Require two-factor authentication and disallow bypass 2fa tokens"로 바꿔 토큰 배포를 막음
