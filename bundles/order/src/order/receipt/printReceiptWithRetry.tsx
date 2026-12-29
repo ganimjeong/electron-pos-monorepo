@@ -1,4 +1,4 @@
-import { getPosBridge, type Receipt, type ReceiptPrintFailureReason } from '@toss-place/pos-bridge';
+import { getPosBridge, type Receipt, type ReceiptPrintFailureReason } from '@mini-pos/pos-bridge';
 import { overlay } from 'overlay-kit';
 
 import { ResultDialog } from '../components/ResultDialog';

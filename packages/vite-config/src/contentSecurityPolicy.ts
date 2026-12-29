@@ -29,7 +29,7 @@ export function contentSecurityPolicy(options?: PolicyOptions): Plugin<{ policy:
   const policy = createContentSecurityPolicy(options);
 
   return {
-    name: 'toss-place:content-security-policy',
+    name: 'mini-pos:content-security-policy',
     apply: 'build',
     // 최종 정책을 밖에서 확인할 수 있게 둠. 설정 조립이 맞는지 테스트에서 읽음
     api: { policy },

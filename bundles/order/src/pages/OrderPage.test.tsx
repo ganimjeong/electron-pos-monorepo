@@ -1,5 +1,5 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
-import { createMockPosBridge, type PosBridge } from '@toss-place/pos-bridge';
+import { createMockPosBridge, type PosBridge } from '@mini-pos/pos-bridge';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { Providers } from '../app/Providers';
@@ -94,7 +94,7 @@ describe('결제 중 화면이 닫혔을 때', () => {
     const bridge = installPosBridge({});
     await bridge.requestCardPayment({ idempotencyKey: 'lost-key', orderId: 'lost', amount: 4500 });
     localStorage.setItem(
-      'toss-place:order:payment-journal',
+      'mini-pos:order:payment-journal',
       JSON.stringify([
         {
           orderId: 'lost',

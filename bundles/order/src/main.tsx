@@ -1,4 +1,4 @@
-import { initMonitoring, rootErrorHandlers } from '@toss-place/monitoring';
+import { initMonitoring, rootErrorHandlers } from '@mini-pos/monitoring';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 

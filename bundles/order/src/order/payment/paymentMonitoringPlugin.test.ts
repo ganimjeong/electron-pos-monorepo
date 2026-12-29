@@ -1,6 +1,6 @@
-import type { Monitor } from '@toss-place/monitoring';
+import type { Monitor } from '@mini-pos/monitoring';
 import { createPaymentClient, createMemoryJournal } from '@ajinjeong/payment-sdk';
-import type { CardPaymentFailureReason } from '@toss-place/pos-bridge';
+import type { CardPaymentFailureReason } from '@mini-pos/pos-bridge';
 import { describe, expect, it, vi } from 'vitest';
 
 import { createPaymentMonitoringPlugin } from './paymentMonitoringPlugin';

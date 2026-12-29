@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import { ErrorBoundary, Suspense } from '@suspensive/react';
-import { vars } from '@toss-place/design-system';
+import { vars } from '@mini-pos/design-system';
 import { overlay } from 'overlay-kit';
 import { useState } from 'react';
 

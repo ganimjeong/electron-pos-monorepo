@@ -13,7 +13,7 @@ const outDir = join(import.meta.dirname, '..', 'dist', BUNDLE_OUT_DIR);
 
 for (const name of BUNDLE_NAMES) {
   // 셸 package.json에 선언한 번들만 찾을 수 있음. 선언을 빠뜨리면 빌드 순서도 보장되지 않으므로 여기서 실패하는 게 맞음
-  const bundleDir = dirname(require.resolve(`@toss-place/${name}/package.json`));
+  const bundleDir = dirname(require.resolve(`@mini-pos/${name}/package.json`));
   const distDir = join(bundleDir, 'dist');
   if (!existsSync(join(distDir, 'index.html'))) {
     throw new Error(`${name} 번들 빌드 결과가 없습니다. 루트에서 yarn build를 먼저 실행해 주세요.`);

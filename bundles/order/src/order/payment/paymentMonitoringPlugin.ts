@@ -1,6 +1,6 @@
-import { monitor, type Monitor } from '@toss-place/monitoring';
+import { monitor, type Monitor } from '@mini-pos/monitoring';
 import { definePaymentPlugin } from '@ajinjeong/payment-sdk';
-import type { CardPaymentFailureReason } from '@toss-place/pos-bridge';
+import type { CardPaymentFailureReason } from '@mini-pos/pos-bridge';
 
 /**
  * 결제 상태 변화를 모니터링으로 보냄.

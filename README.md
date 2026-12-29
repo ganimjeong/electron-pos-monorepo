@@ -1,7 +1,7 @@
-# Toss Place POS
+# electron-pos-monorepo
 
 매장용 POS 프론트엔드. 웹 기술로 만든 기능을 도메인별 웹뷰 번들로 나누고, Electron 셸이 번들을 띄우는 구조임.
-번들은 표준 POS 인터페이스(`@toss-place/pos-bridge`)만 알고 있어서 같은 코드가 데스크톱, 태블릿, 브라우저에서 그대로 동작함.
+번들은 표준 POS 인터페이스(`@mini-pos/pos-bridge`)만 알고 있어서 같은 코드가 데스크톱, 태블릿, 브라우저에서 그대로 동작함.
 
 ## 구조
 
@@ -57,7 +57,7 @@ yarn dev:shell
 
 ```sh
 yarn build
-yarn workspace @toss-place/shell start
+yarn workspace @mini-pos/shell start
 ```
 
 셸 빌드는 각 번들의 빌드 결과를 `apps/shell/dist/bundles`로 복사함. 패키징 전후 번들 경로가 같음.
@@ -66,8 +66,8 @@ yarn workspace @toss-place/shell start
 
 ```sh
 yarn build
-yarn workspace @toss-place/shell package --mac   # 또는 --win
-yarn workspace @toss-place/shell smoke           # 번들이 실제로 그려지는지 확인
+yarn workspace @mini-pos/shell package --mac   # 또는 --win
+yarn workspace @mini-pos/shell smoke           # 번들이 실제로 그려지는지 확인
 ```
 
 `pos@x.y.z` 태그를 올리면 GitHub Actions가 macOS, Windows에서 패키징하고 스모크 테스트를 통과한 경우에만 릴리스를 만듦.

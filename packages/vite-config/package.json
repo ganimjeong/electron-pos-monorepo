@@ -1,5 +1,5 @@
 {
-  "name": "@toss-place/vite-config",
+  "name": "@mini-pos/vite-config",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -20,7 +20,7 @@
     "vitest": "^5.0.0"
   },
   "devDependencies": {
-    "@toss-place/tsconfig": "workspace:^",
+    "@mini-pos/tsconfig": "workspace:^",
     "@types/node": "^24.0.0",
     "typescript": "~6.0.3",
     "vite": "^8.3.5",

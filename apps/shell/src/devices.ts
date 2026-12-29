@@ -1,4 +1,4 @@
-import type { CardPaymentApproval, PosBridge } from '@toss-place/pos-bridge';
+import type { CardPaymentApproval, PosBridge } from '@mini-pos/pos-bridge';
 
 /** 손님이 카드를 꽂고 승인이 나기까지 걸리는 시간을 흉내 냄 */
 const CARD_APPROVAL_DELAY_MS = 3000;

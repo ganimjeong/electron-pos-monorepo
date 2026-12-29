@@ -1,5 +1,5 @@
 {
-  "name": "@toss-place/shell",
+  "name": "@mini-pos/shell",
   "version": "0.1.1",
   "description": "매장용 미니 POS 데스크톱 셸",
   "author": "ganimjeong",
@@ -16,10 +16,10 @@
     "test": "vitest run --passWithNoTests"
   },
   "devDependencies": {
-    "@toss-place/cash": "workspace:^",
-    "@toss-place/order": "workspace:^",
-    "@toss-place/pos-bridge": "workspace:^",
-    "@toss-place/tsconfig": "workspace:^",
+    "@mini-pos/cash": "workspace:^",
+    "@mini-pos/order": "workspace:^",
+    "@mini-pos/pos-bridge": "workspace:^",
+    "@mini-pos/tsconfig": "workspace:^",
     "@types/node": "^24.0.0",
     "electron": "^45.0.0",
     "electron-builder": "^26.18.0",

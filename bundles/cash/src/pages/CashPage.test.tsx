@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from '@testing-library/react';
-import { createMockPosBridge } from '@toss-place/pos-bridge';
+import { createMockPosBridge } from '@mini-pos/pos-bridge';
 import { afterEach, describe, expect, it } from 'vitest';
 
 import { Providers } from '../app/Providers';

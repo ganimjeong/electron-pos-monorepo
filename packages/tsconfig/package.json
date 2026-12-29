@@ -1,5 +1,5 @@
 {
-  "name": "@toss-place/tsconfig",
+  "name": "@mini-pos/tsconfig",
   "version": "0.0.0",
   "private": true,
   "files": [

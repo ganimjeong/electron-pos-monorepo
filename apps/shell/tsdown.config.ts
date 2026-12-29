@@ -8,7 +8,7 @@ const shared = {
   deps: {
     neverBundle: ['electron'],
     // Electron 런타임에서 워크스페이스 패키지를 찾을 수 없으므로 전부 번들에 포함함
-    alwaysBundle: [/^@toss-place\//],
+    alwaysBundle: [/^@mini-pos\//],
   },
 } satisfies UserConfig;
 

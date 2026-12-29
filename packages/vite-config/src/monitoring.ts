@@ -52,7 +52,7 @@ export function sourceMapUploadPlugins({ release, sourceMapUpload }: MonitoringE
 
 /**
  * Sentry 릴리스 이름에는 `/`를 쓸 수 없어서(400 Bad Request) scope 구분자를 `-`로 바꿈.
- * 예: `@toss-place/order`, `0.1.0` → `toss-place-order@0.1.0`
+ * 예: `@mini-pos/order`, `0.1.0` → `mini-pos-order@0.1.0`
  */
 export function toReleaseName(packageName: string, version: string) {
   return `${packageName.replace(/^@/, '').replace('/', '-')}@${version}`;

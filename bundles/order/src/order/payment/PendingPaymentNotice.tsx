@@ -1,7 +1,7 @@
 import { css } from '@emotion/react';
-import { Button, vars } from '@toss-place/design-system';
+import { Button, vars } from '@mini-pos/design-system';
 import { useSuspenseQuery } from '@tanstack/react-query';
-import { formatWon } from '@toss-place/utils';
+import { formatWon } from '@mini-pos/utils';
 import { useState } from 'react';
 
 import { paymentClient } from './paymentClient';

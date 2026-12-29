@@ -18,7 +18,7 @@ describe('BUNDLES', () => {
     const dependencies = Object.keys(packageJson.devDependencies);
 
     expect(dependencies).toEqual(
-      expect.arrayContaining(BUNDLE_NAMES.map(name => `@toss-place/${name}`)),
+      expect.arrayContaining(BUNDLE_NAMES.map(name => `@mini-pos/${name}`)),
     );
   });
 });

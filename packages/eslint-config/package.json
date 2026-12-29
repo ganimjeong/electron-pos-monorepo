@@ -1,5 +1,5 @@
 {
-  "name": "@toss-place/eslint-config",
+  "name": "@mini-pos/eslint-config",
   "version": "0.0.0",
   "private": true,
   "type": "module",

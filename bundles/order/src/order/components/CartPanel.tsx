@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
-import { Button, vars } from '@toss-place/design-system';
-import { formatWon } from '@toss-place/utils';
+import { Button, vars } from '@mini-pos/design-system';
+import { formatWon } from '@mini-pos/utils';
 
 import type { CartItem } from '../models';
 

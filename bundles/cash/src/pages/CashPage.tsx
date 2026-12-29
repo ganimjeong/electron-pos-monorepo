@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import { ErrorBoundary, Suspense } from '@suspensive/react';
-import { Button, vars } from '@toss-place/design-system';
+import { Button, vars } from '@mini-pos/design-system';
 import { useState } from 'react';
 
 import { CashCountForm } from '../cash/components/CashCountForm';
